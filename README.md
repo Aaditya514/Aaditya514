@@ -45,37 +45,6 @@
 
 <br/>
 
-<img src="assets/t-activity.svg" width="100%" alt="Latest activity" />
-
-<!--START_SECTION:repos-->
-| Repository | Language | ⭐ | Last push |
-|---|---|---|---|
-| [**broski**](https://github.com/Aaditya514/broski) | Python | 0 | 2026-11-28 |
-| [**auto-meds**](https://github.com/Aaditya514/auto-meds) | Java | 0 | 2026-11-15 |
-| [**My-Money**](https://github.com/Aaditya514/My-Money) | HTML | 0 | 2026-10-21 |
-| [**the-college-life**](https://github.com/Aaditya514/the-college-life) | TypeScript | 0 | 2026-10-16 |
-| [**Aaditya514.github.io**](https://github.com/Aaditya514/Aaditya514.github.io) | JavaScript | 0 | 2026-10-02 |
-<!--END_SECTION:repos-->
-
-<details>
-<summary><b>⚡ Latest commits</b></summary>
-<br/>
-
-<!--START_SECTION:commits-->
-- `2026-11-28` [broski](https://github.com/Aaditya514/broski) — feat: merge Sprint 6 PySide6 Desktop UI & System Hardening into main
-- `2026-11-28` [broski](https://github.com/Aaditya514/broski) — feat(ui): complete Sprint 6 - PySide6 floating HUD pill, system tray me…
-- `2026-11-28` [broski](https://github.com/Aaditya514/broski) — feat: merge Sprint 5 Security Gated System Tools & Deep Integrations in…
-- `2026-11-08` [auto-meds](https://github.com/Aaditya514/auto-meds) — chore: remove legacy architecture artifacts, scratch notes, and update…
-- `2026-10-21` [My-Money](https://github.com/Aaditya514/My-Money) — feat: enforce mandatory mobile number during registration and add in-me…
-- `2026-10-21` [My-Money](https://github.com/Aaditya514/My-Money) — feat: simplify registration to direct auto-login with mandatory mobile…
-<!--END_SECTION:commits-->
-
-</details>
-
-<sub>This section refreshes itself every few hours with a GitHub Action.</sub>
-
-<br/>
-
 <img src="assets/t-stats.svg" width="100%" alt="Live stats" />
 
 <div align="center">
